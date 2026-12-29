@@ -1,0 +1,17 @@
+# Sketch, not prevalidated for deployment. Use CLI-generated template for selected runtime/compute.
+bundle:
+  name: professional-study
+variables:
+  catalog:
+    description: Authorized laboratory catalog
+  schema:
+    description: Authorized laboratory schema
+targets:
+  dev:
+    mode: development
+    default: true
+    variables:
+      catalog: REPLACE_WITH_LAB_CATALOG
+      schema: REPLACE_WITH_LAB_SCHEMA
+# Define resources.jobs using a task supported by your workspace and pass catalog/schema widgets.
+# Run databricks bundle validate -t dev only after adapting the template to real workspace settings.

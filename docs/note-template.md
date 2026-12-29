@@ -1,0 +1,11 @@
+# Sessão de estudo
+- Data:
+- Módulo / objetivo:
+- Explicação em minhas palavras:
+- Exemplo técnico (código ou arquitetura):
+- Resultado esperado e observado:
+- Erro e solução:
+- Limitação do ambiente:
+- Questões acertadas:
+- Próxima revisão:
+- Commit / evidência:

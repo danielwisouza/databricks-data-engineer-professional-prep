@@ -1,0 +1,5 @@
+{"order_id":"O001","customer_id":"C01","event_ts":"2027-01-25T10:07:00","seq":3,"op":"U","amount":110.0,"status":"paid"}
+{"order_id":"O002","customer_id":"C02","event_ts":"2027-01-25T10:06:00","seq":2,"op":"D","amount":80.0,"status":"cancelled"}
+{"order_id":"O001","customer_id":"C01","event_ts":"2027-01-25T10:05:00","seq":2,"op":"U","amount":120.0,"status":"paid"}
+{"order_id":"O001","customer_id":"C01","event_ts":"2027-01-25T10:07:00","seq":3,"op":"U","amount":110.0,"status":"paid"}
+{"order_id":"O004","customer_id":"C01","event_ts":"2027-01-25T10:08:00","seq":1,"op":"I","amount":40.0,"status":"paid"}

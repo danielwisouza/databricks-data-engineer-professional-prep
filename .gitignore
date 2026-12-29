@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.databricks/
+.venv/
+*.log
+*.token
+*.pem
+*.key
+.DS_Store
+Thumbs.db
