@@ -1,30 +1,35 @@
-# Databricks Data Engineer Professional — Study & Recertification
+# Databricks Data Engineer Professional
 
-> Trilha independente de preparação avançada, continuação do [Data Engineer Associate](https://github.com/danielwisouza/databricks-data-engineer-associate-prep). Objetivo: renovar a certificação, consolidar experiência em produção e construir portfólio reproduzível com dados sintéticos.
+**[Daniel Willians](https://danielwisouza.com) · 9 módulos · 6 semanas · [Trilha Associate](https://github.com/danielwisouza/databricks-data-engineer-associate-prep)**
 
-**Guia:** atualizado em 09/10/2026; conferido em 29/12/2026. Confira novamente duas semanas antes da prova.
+Você já constrói pipelines em SQL ou PySpark? Aqui você vai investigar falhas, medir custos e justificar decisões de arquitetura. Use o projeto para mostrar como seu pipeline se recupera de uma falha e como você verificou o resultado.
 
-## 1. Sobre a prova
+[Comece pelo módulo 01](01-developing-code/README.md) · [Projeto prático](project/README.md) · [Simulados](mock-exams/README.md)
 
-| Característica | Professional — exame completo |
-|---|---|
-| Questões pontuadas | 60 de múltipla escolha; questões não pontuadas adicionais podem existir |
-| Duração | 120 minutos |
-| Valor de referência | US$ 200 + tributos aplicáveis |
-| Formato | Supervisionada, online ou centro de teste; sem consulta |
-| Idioma | O guia de outubro lista inglês; a página menciona outros idiomas. Confirme opções no agendamento. |
-| Pré-requisito | Nenhum obrigatório; um ano de prática recomendado |
-| Validade | 2 anos; o guia orienta realizar o exame vigente para recertificar |
+## Primeira aula sugerida
 
-Não pressuponha voucher gratuito para a Professional nem modalidade reduzida. Confirme as condições, data-limite e modalidade na sua conta. O corte oficial não é publicado. Os critérios deste repo são metas pessoais.
+**O job falhou depois de gravar os dados. É seguro executar de novo?**
 
-- [Guia oficial Professional — 09/10/2026](https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Professional-Exam-Guide-9-Oct-2026.pdf)
-- [Página da certificação](https://www.databricks.com/learn/certification/data-engineer-professional)
-- [Databricks Academy](https://customer-academy.databricks.com/)
-- [Documentação](https://docs.databricks.com/)
-- [Free Edition](https://www.databricks.com/learn/free-edition)
+1. Simule um lote com os pedidos 101 e 102. Considere que a gravação terminou, mas a tarefa falhou antes de registrar o sucesso.
+2. Compare duas estratégias para repetir o lote. A primeira sempre adiciona linhas. A segunda insere apenas pedidos cujo identificador ainda não existe no destino.
+3. Escreva um teste que valide a quantidade de linhas e a unicidade da chave após duas execuções.
 
-## 2. Roadmap por domínio
+**Resultado esperado** — Com o destino inicialmente vazio e uma linha por pedido na origem, a primeira estratégia gera quatro linhas e a segunda mantém duas. Se o valor do pedido 102 mudar, que regra você usaria para distinguir uma correção de um evento atrasado?
+
+## Plano de estudo sugerido
+
+| Semana | Módulos | O que demonstrar |
+|---|---|---|
+| 1 | 01 | Isolar a lógica de transformação e testar a repetição de um lote. |
+| 2 | 01 e 02 | Recuperar uma carga interrompida e conferir as chaves processadas. |
+| 3 | 03 e 04 | Separar registros inválidos e definir quando um alerta exige intervenção. |
+| 4 | 05 e 06 | Comparar duas execuções com os mesmos dados e testar acesso a uma coluna sensível. |
+| 5 | 07 a 09 | Documentar a granularidade da tabela final, publicar em desenvolvimento e ensaiar a recuperação. |
+| 6 | Revisão | Resolver dois simulados em dias diferentes e justificar as decisões mais difíceis. |
+
+Use um ambiente de laboratório com dados fictícios. Registre no [diário de erros](docs/error-log.md) a hipótese, o teste e o resultado observado. Guarde suas anotações em uma cópia própria e mantenha credenciais e dados de clientes fora do Git.
+
+## Módulos e pesos de referência
 
 | # | Domínio | Peso |
 |---|---|---:|
@@ -38,47 +43,31 @@ Não pressuponha voucher gratuito para a Professional nem modalidade reduzida. C
 | 08 | [Debugging and Deploying](08-debugging-deploying/README.md) | 10% |
 | 09 | [Data Modeling](09-data-modeling/README.md) | 5% |
 
-## 3. Como estudar
+## Preparação para a certificação
 
-1. Antes de consultar material, responda o diagnóstico. Explique por que cada alternativa está correta ou incorreta.
-2. Leia a teoria de cada módulo e valide conceitos na documentação atual.
-3. Faça o lab no workspace de estudo. Registre limites de licença, região, compute, runtime ou permissões. Nunca use dados ou credenciais de clientes.
-4. Faça as 30 questões do módulo (caso, raciocínio e validação) e registre erros em [docs/error-log.md](docs/error-log.md).
-5. Faça commits de implementações próprias e evidências; não coloque resultados não executados no portfólio.
-6. Realize dois simulados de 60 questões em 120 minutos. Os simulados são amostras distintas do banco de treino, portanto pratique sem consultar o gabarito e interprete resultados considerando exposição prévia.
+Confira a versão vigente do guia oficial antes de agendar a prova. Os dados abaixo refletem o material de referência do repositório.
 
-**Cronograma:** [25/01–07/03/2027](docs/study-plan.md), após as quatro semanas do Associate. Meta pessoal: pelo menos 51/60 (85%) em dois simulados e revisão oral dos erros.
+| Característica | Professional — exame completo |
+|---|---|
+| Questões pontuadas | 60 de múltipla escolha; questões não pontuadas adicionais podem existir |
+| Duração | 120 minutos |
+| Valor de referência | US$ 200 + tributos aplicáveis |
+| Formato | Supervisionada, online ou centro de teste; sem consulta |
+| Idioma | O guia de outubro lista inglês; a página menciona outros idiomas. Confirme opções no agendamento. |
+| Pré-requisito | Nenhum obrigatório; um ano de prática recomendado |
+| Validade | 2 anos; o guia orienta realizar o exame vigente para recertificar |
 
-## 4. Estrutura
+Não pressuponha voucher gratuito para a Professional nem modalidade reduzida. Confirme as condições, data-limite e modalidade na sua conta. O corte oficial não é publicado. Use os simulados para identificar lacunas.
 
-```
-databricks-data-engineer-professional-prep/
-├── README.md
-├── AGENTS.md
-├── CLAUDE.md
-├── .agents/skills/databricks-professional-tutor/
-├── .claude/skills/databricks-professional-tutor/
-├── 01-developing-code/
-├── 02-data-ingestion/
-├── 03-data-manipulation/
-├── 04-monitoring-alerting/
-├── 05-cost-performance/
-├── 06-security-compliance/
-├── 07-data-governance/
-├── 08-debugging-deploying/
-├── 09-data-modeling/
-├── docs/
-├── mock-exams/
-├── project/
-├── datasets/
-└── .gitignore
-```
+- [Guia oficial Professional — 09/10/2026](https://www.databricks.com/sites/default/files/2026-10/Databricks-Certified-Data-Engineer-Professional-Exam-Guide-9-Oct-2026.pdf)
+- [Página da certificação](https://www.databricks.com/learn/certification/data-engineer-professional)
+- [Databricks Academy](https://customer-academy.databricks.com/)
+- [Documentação](https://docs.databricks.com/)
+- [Free Edition](https://www.databricks.com/learn/free-edition)
 
-Cada módulo tem README, PowerPoint editável e PDF correspondente (47 slides), 30 questões originais, gabarito comentado e laboratório. São 270 questões no banco e 423 slides nos nove módulos.
+## Tutor opcional
 
-## 5. Tutor híbrido
-
-Use Codex na raiz:
+No Codex, abra sua cópia do repositório e use o pedido abaixo.
 
 ```text
 $databricks-professional-tutor Leia o progresso e inicie o módulo 01. Faça uma questão por vez, peça minha justificativa e atualize o registro quando eu responder.
@@ -86,21 +75,8 @@ $databricks-professional-tutor Leia o progresso e inicie o módulo 01. Faça uma
 
 No Claude Code, use o comando/prompt equivalente e `CLAUDE.md`; no ChatGPT Projects, anexe `docs/tutor/Tutor_Professional_ChatGPT.md` e o módulo atual. Nunca revele respostas antes da tentativa.
 
-## 6. GitHub
+## Material complementar
 
-Crie um repositório vazio com o nome `databricks-data-engineer-professional-prep` e revise os arquivos antes de publicar:
+O [cronograma original do autor](docs/study-plan.md) inclui datas pessoais e sugestões de sessões. Para começar em qualquer data, siga as semanas acima.
 
-```powershell
-git init
-git add .
-git commit -m "docs: initialize professional certification study roadmap"
-git branch -M main
-git remote add origin https://github.com/danielwisouza/databricks-data-engineer-professional-prep.git
-git push -u origin main
-```
-
-Se o remoto já contiver arquivos, integre as mudanças antes do push; não force sobrescrita.
-
-## 7. Aviso
-
-Material independente: questões autorais, não são perguntas reais nem dumps da prova. Recursos variam por edição, cloud, região e permissões. Consulte a documentação antes de executar exemplos que alterem objetos ou tenham custo.
+Material educacional independente, sem afiliação à Databricks. As questões são autorais. O desempenho nos exercícios não garante aprovação.
