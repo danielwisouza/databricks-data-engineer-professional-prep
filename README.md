@@ -1,6 +1,8 @@
 # Databricks Data Engineer Professional — Study & Recertification
 
-> Trilha independente de preparação avançada, continuação do [Data Engineer Associate](https://github.com/danielwisouza/databricks-data-engineer-associate-prep). Objetivo: renovar a certificação, consolidar experiência em produção e construir portfólio reproduzível com dados sintéticos.
+> Meu caderno de estudos para renovar a certificação Databricks Data Engineer Professional. É a continuação da [trilha Associate](https://github.com/danielwisouza/databricks-data-engineer-associate-prep).
+
+[Plano de estudos](docs/study-plan.md) · [Progresso](docs/progress.md) · [Registro de erros](docs/error-log.md) · [Simulados](mock-exams/)
 
 **Guia:** atualizado em 09/10/2026; conferido em 29/12/2026. Confira novamente duas semanas antes da prova.
 
@@ -44,7 +46,7 @@ Não pressuponha voucher gratuito para a Professional nem modalidade reduzida. C
 2. Leia a teoria de cada módulo e valide conceitos na documentação atual.
 3. Faça o lab no workspace de estudo. Registre limites de licença, região, compute, runtime ou permissões. Nunca use dados ou credenciais de clientes.
 4. Faça as 30 questões do módulo (caso, raciocínio e validação) e registre erros em [docs/error-log.md](docs/error-log.md).
-5. Faça commits de implementações próprias e evidências; não coloque resultados não executados no portfólio.
+5. Refaça as questões que errou sem consultar o gabarito. Registre em [Progresso](docs/progress.md) quais assuntos ainda precisa revisar.
 6. Realize dois simulados de 60 questões em 120 minutos. Os simulados são amostras distintas do banco de treino, portanto pratique sem consultar o gabarito e interprete resultados considerando exposição prévia.
 
 **Cronograma:** [25/01–07/03/2027](docs/study-plan.md), após as quatro semanas do Associate. Meta pessoal: pelo menos 51/60 (85%) em dois simulados e revisão oral dos erros.
@@ -86,21 +88,6 @@ $databricks-professional-tutor Leia o progresso e inicie o módulo 01. Faça uma
 
 No Claude Code, use o comando/prompt equivalente e `CLAUDE.md`; no ChatGPT Projects, anexe `docs/tutor/Tutor_Professional_ChatGPT.md` e o módulo atual. Nunca revele respostas antes da tentativa.
 
-## 6. GitHub
-
-Crie um repositório vazio com o nome `databricks-data-engineer-professional-prep` e revise os arquivos antes de publicar:
-
-```powershell
-git init
-git add .
-git commit -m "docs: initialize professional certification study roadmap"
-git branch -M main
-git remote add origin https://github.com/danielwisouza/databricks-data-engineer-professional-prep.git
-git push -u origin main
-```
-
-Se o remoto já contiver arquivos, integre as mudanças antes do push; não force sobrescrita.
-
-## 7. Aviso
+## 6. Aviso
 
 Material independente: questões autorais, não são perguntas reais nem dumps da prova. Recursos variam por edição, cloud, região e permissões. Consulte a documentação antes de executar exemplos que alterem objetos ou tenham custo.
